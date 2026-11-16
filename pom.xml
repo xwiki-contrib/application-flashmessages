@@ -41,6 +41,7 @@
     <xwiki.issueManagement.jira.id>XAFLASHM</xwiki.issueManagement.jira.id>
   </properties>
   <modules>
+    <module>application-flashmessages-api</module>
     <module>application-flashmessages-ui</module>
     <module>application-flashmessages-xip</module>
   </modules>
