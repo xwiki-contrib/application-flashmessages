@@ -34,9 +34,6 @@
   <packaging>pom</packaging>
   <description>Schedule and display flash announcements to one or multiple groups. Messages can be set as one off or recurring events.</description>
   <properties>
-    <!-- Don't run CLIRR here since there's no Java code. -->
-    <xwiki.clirr.skip>true</xwiki.clirr.skip>
-
     <xwiki.release.jira.skip>false</xwiki.release.jira.skip>
     <xwiki.issueManagement.jira.id>XAFLASHM</xwiki.issueManagement.jira.id>
   </properties>
