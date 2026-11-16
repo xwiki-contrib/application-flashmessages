@@ -40,6 +40,8 @@
       sidali:flash-messages-application,
       org.xwiki.contrib:application-flashmessages
     </xwiki.extension.features>
+    <!-- Don't run CLIRR here since there's no Java code. -->
+    <xwiki.clirr.skip>true</xwiki.clirr.skip>
   </properties>
   <dependencies>
     <dependency>
