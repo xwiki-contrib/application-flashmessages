@@ -47,7 +47,7 @@
 ### Missing: flash.panels.quicklinktitle=Flash Messages
 
 ## Livetable ##
-flash.livetable.doc.name=名称
+flash.livetable.doc.title=名称
 flash.livetable.dateBegin=開始日
 flash.livetable.dateEnd=終了日
 flash.livetable.groups=グループ

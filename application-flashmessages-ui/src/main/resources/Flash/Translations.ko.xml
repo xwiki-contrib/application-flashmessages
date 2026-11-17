@@ -47,7 +47,7 @@ flash.home.msginfo=지식 베이스에 게시된 FLASH 메시지의 기록을 �
 flash.panels.quicklinktitle=플래시 메시지
 
 ## Livetable ##
-flash.livetable.doc.name=이름
+flash.livetable.doc.title=이름
 flash.livetable.dateBegin=시작일
 flash.livetable.dateEnd=종료일
 flash.livetable.groups=여러 떼

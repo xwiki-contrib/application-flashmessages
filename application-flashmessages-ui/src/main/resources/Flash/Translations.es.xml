@@ -47,7 +47,7 @@ flash.home.msginfo=Vea a continuación el histórico de mensajes FLASH publicado
 flash.panels.quicklinktitle=Mensajes flash
 
 ## Livetable ##
-flash.livetable.doc.name=Nombre
+flash.livetable.doc.title=Nombre
 flash.livetable.dateBegin=Fecha de inicio
 flash.livetable.dateEnd=Fecha de finalización
 flash.livetable.groups=Grupos
