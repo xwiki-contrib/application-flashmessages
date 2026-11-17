@@ -47,7 +47,7 @@ flash.home.msginfo=Просмотр истории флэш-сообщений, 
 flash.panels.quicklinktitle=Флэш-сообщения
 
 ## Livetable ##
-flash.livetable.doc.name=Имя
+flash.livetable.doc.title=Имя
 flash.livetable.dateBegin=Дата начала
 flash.livetable.dateEnd=Дата окончания
 flash.livetable.groups=Группы
