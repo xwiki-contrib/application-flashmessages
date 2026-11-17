@@ -39,7 +39,7 @@ import org.xwiki.contrib.flashmessages.internal.FlashMessagesManager;
  * Script service for the flash messages.
  *
  * @version $Id$
- * @since 1.11.0
+ * @since 2.0.0
  */
 @Component
 @Named("flashmessages")

@@ -40,7 +40,7 @@ import org.xwiki.contrib.flashmessages.rest.FlashMessageResource;
  * Default implementation of {@link FlashMessageResource}.
  *
  * @version $Id$
- * @since 1.11.0
+ * @since 2.0.0
  */
 @Component
 @Named("org.xwiki.contrib.flashmessages.internal.rest.DefaultFlashMessageResource")
