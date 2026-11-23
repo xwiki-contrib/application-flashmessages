@@ -47,7 +47,7 @@
     <dependency>
       <groupId>org.xwiki.contrib</groupId>
       <artifactId>application-flashmessages-ui</artifactId>
-      <version>${project.version}</version>
+      <version>1.1.13-SNAPSHOT</version>
       <type>xar</type>
       <scope>runtime</scope>
     </dependency>
