@@ -33,7 +33,7 @@ import org.xwiki.stability.Unstable;
  * Provides operations on flash message pages.
  *
  * @version $Id$
- * @since 1.11.0
+ * @since 2.0.0
  */
 @Path("/wikis/{wikiName}/spaces/{spaceName: .+}/pages/{pageName}/flash/seen")
 @Unstable

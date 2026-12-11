@@ -67,7 +67,7 @@ import com.xpn.xwiki.objects.BaseObject;
  * Holds the flash messages logic: which messages the current user should see and whether they confirmed them.
  *
  * @version $Id$
- * @since 1.11.0
+ * @since 2.0.0
  */
 @Component(roles = FlashMessagesManager.class)
 @Singleton
