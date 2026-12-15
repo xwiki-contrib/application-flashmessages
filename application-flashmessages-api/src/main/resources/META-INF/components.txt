@@ -1,0 +1,3 @@
+org.xwiki.contrib.flashmessages.internal.FlashMessagesManager
+org.xwiki.contrib.flashmessages.internal.rest.DefaultFlashMessageResource
+org.xwiki.contrib.flashmessages.script.FlashMessagesScriptService
