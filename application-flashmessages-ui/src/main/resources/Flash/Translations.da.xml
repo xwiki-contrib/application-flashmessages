@@ -42,6 +42,7 @@
   <content>## Administration ##
 admin.flashmessages=Flash-beskeder
 flash.creation.utcinfo=Tidspunktet for advarsler er baseret på UTC. Du kan tjekke UTC-tiden med knappen "Nu" i kalenderen
+flash.flashmessages.confirm=OK
 flash.home.title=Flash-poster
 flash.home.msginfo=Se her historikken over flash-beskeder, der er udgivet i vidensbasen.
 flash.panels.quicklinktitle=Flash-beskeder
@@ -53,9 +54,11 @@ flash.livetable.dateEnd=Slutdato
 flash.livetable.groups=Grupper
 flash.livetable.message=Besked
 flash.livetable.doc.date=Opdateringsdato
+flash.livetable.wikiScope=Beskedens rækkevidde
 flash.livetable._actions.edit=Rediger
 flash.livetable._actions.delete=Slet
 flash.livetable._actions=Handlinger
+flash.livetable.emptyvalue=-
 
 ## Class ##
 Flash.FlashClass_dateBegin=Startdato
@@ -77,6 +80,9 @@ Flash.FlashClass_repeatDays_saturday=Lørdag
 Flash.FlashClass_repeatDays_sunday=Søndag
 Flash.FlashClass_message=Besked
 Flash.FlashClass_groups=Grupper
+Flash.FlashClass_wikiScope=Beskedens rækkevidde
+Flash.FlashClass_wikiScope_currentWiki=Aktuel wiki
+Flash.FlashClass_wikiScope_allWikis=Alle underwikier
 
 ## Sheet ##
 flash.repeat.summary=Oversigt over gentagelse
@@ -87,5 +93,9 @@ flash.repeat.summary.daily=dag
 flash.repeat.summary.weekly=uge
 flash.repeat.summary.monthly=måned
 flash.repeat.summary.yearly=år
+
+## Template Provider ##
+templateProvider.flashmessages.name=Flash-beskeder
+templateProvider.flashmessages.description=Planlagte flash-beskeder til en eller flere grupper
 </content>
 </xwikidoc>
